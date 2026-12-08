@@ -1,0 +1,15 @@
+# служебные файлы Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# результаты запуска: базы, выгрузки, parquet
+out/
+*.db-journal
+*.db-wal
+*.db-shm
+
+# настройки редакторов
+.idea/
+.vscode/
